@@ -1,0 +1,21 @@
+*Weeks 1-6: Foundation*
+• SOC lab environment (VirtualBox, 3 VMs)
+• Network monitoring (Suricata IDS, Zeek, Wireshark)
+• Enterprise firewall (pfSense + IPS)
+• Hardened Windows & Linux (CIS Benchmarks)
+• Secured Active Directory (GPO hardening)
+
+*Weeks 7-12: Detection & Hunting*
+• ELK Stack SIEM (centralized logging)
+• 30+ detection rules (MITRE ATT&CK mapped)
+• Threat intelligence (MISP, AlienVault OTX)
+• Threat hunting (OSQuery)
+• Incident response (ransomware simulation)
+• Digital forensics (Volatility, KAPE)
+
+*Weeks 13-16: Advanced Operations*
+• Complete EDR (Wazuh + YARA rules)
+• Vulnerability management (OpenVAS)
+• AWS cloud security (IAM, CloudTrail, GuardDuty)
+• Purple team capstone (attack chain testing)
+• GitHub portfolio (all artifacts)
